@@ -11,7 +11,7 @@ techniques this gap enables, and a one-command self-check script.
 Companion piece (the narrative version — every production-pinned version of `react` still
 points at a GitHub org it moved out of, and why that's not just a 2022 problem anymore):
 [dev.to/ronin13 — npm Still Says react Lives at
-facebook/react](https://dev.to/ronin13/npm-still-says-react-lives-at-facebook-react-for-every-pinned-version-thats-already-wrong).
+facebook/react](https://dev.to/ronin13/npm-still-says-react-lives-at-facebookreact-for-every-pinned-version-thats-already-wrong-30hg).
 
 ## Where the field lives, per registry
 
